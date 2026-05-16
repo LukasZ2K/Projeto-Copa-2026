@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestor de Figurinhas - Copa 2026</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Gestor de Figurinhas - Copa 2026</h1>
+
+      <label>Total de Figurinhas do Álbum:</label>
+      <input type="number" id="totalFigurinhas" placeholder="Ex: 670" />
+
+      <label>Figurinhas Coladas:</label>
+      <input type="number" id="figurinhasColadas" placeholder="Ex: 320" />
+
+      <label>Figurinhas Repetidas:</label>
+      <input type="number" id="figurinhasRepetidas" placeholder="Ex: 45" />
+
+      <button onclick="atualizarPainel()">Calcular Progresso</button>
+
+      <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
